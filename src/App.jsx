@@ -22,6 +22,7 @@ import {
   Gift,
   RotateCcw,
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 
 // ============================================================================
 // 1. CENTRALIZED CONFIGURATION & MEDIA
@@ -4393,6 +4394,9 @@ export default function App() {
       {isEventInquiryOpen && (
         <EventInquiryModal onClose={() => setIsEventInquiryOpen(false)} />
       )}
+
+      {/* VERCEL WEB ANALYTICS */}
+      <Analytics />
     </div>
   );
 }
